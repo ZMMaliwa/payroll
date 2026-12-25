@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: ${JDBC_URL:jdbc:postgresql://127.0.0.1:5432/payroll}
+    username: ${DB_USER:payroll}
+    password: ${DB_PASSWORD:}
+    hikari: { maximum-pool-size: 8, connection-timeout: 10000 }
+  threads.virtual.enabled: true
+  web.resources.cache.cachecontrol.max-age: 1h
+server:
+  port: ${PORT:8160}
+  shutdown: graceful
+  compression: { enabled: true, mime-types: "application/json,text/html,text/css,text/javascript,application/javascript" }
+  tomcat.max-http-form-post-size: 64KB
