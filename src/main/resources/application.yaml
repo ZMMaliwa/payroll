@@ -5,7 +5,7 @@ spring:
     password: ${DB_PASSWORD:}
     hikari: { maximum-pool-size: 8, connection-timeout: 10000 }
   threads.virtual.enabled: true
-  web.resources.cache.cachecontrol.max-age: 1h
+  web.resources.cache.cachecontrol.no-cache: true
 server:
   port: ${PORT:8160}
   shutdown: graceful
